@@ -146,6 +146,10 @@ export default function App() {
             setStatus('active');
             sessionPromise.then(session => {
               sessionRef.current = session;
+              // Send a hidden prompt to trigger an initial welcome message
+              session.sendRealtimeInput({ 
+                text: "Namaste! Give a very short, friendly welcome in Hinglish (max 1 sentence)." 
+              });
               startMic();
             });
           },
