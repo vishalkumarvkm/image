@@ -104,7 +104,7 @@ export default function App() {
 
   const [isCapturingFrame, setIsCapturingFrame] = useState(false);
   const [lastCapturedFrame, setLastCapturedFrame] = useState<string | null>(null);
-  const [cameraFacingMode, setCameraFacingMode] = useState<'user' | 'environment'>('user');
+  const [cameraFacingMode, setCameraFacingMode] = useState<'user' | 'environment'>('environment');
   const [isPreviewActive, setIsPreviewActive] = useState(false);
 
   const VISION_TRIGGER_COOLDOWN_MS = 8000;
